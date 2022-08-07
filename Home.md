@@ -38,13 +38,12 @@ To switch the background image alpha value from Python, use this command:
 
 # Installation
 
-1. Move the `align_bone_with_mesh` directory inside Blender's `\scripts\addons\` directory, e.g. `C:\Programs\blender\2.93\scripts\addons\`.
+1. Move the `camera_keyb0ard_shortcuts` directory inside Blender's `\scripts\addons\` directory, e.g. `C:\Programs\blender\2.93\scripts\addons\`.
 2. Open Blender, then go to `Edit -> Preferences`. The Blender Preferences window will appear.
 3. Click the `Add-ons` tab.
-4. Search for the word `align` and check the checkbox for `3D View: Align Bone with Mesh`.
+4. Search for the words `camera keyboard` and check the checkbox for `System: Camera Keyboard Shortcuts`.
 
-![image](https://user-images.githubusercontent.com/11555816/183297093-1285f00f-8865-4dde-b68f-dce421633332.png)
-
+![image](https://user-images.githubusercontent.com/11555816/183301910-ee3e5f6f-2ed6-46b6-a923-c47757da2ec4.png)
 
 
 
