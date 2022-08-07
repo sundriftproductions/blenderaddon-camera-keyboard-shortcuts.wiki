@@ -38,7 +38,7 @@ To switch the background image alpha value from Python, use this command:
 
 # Installation
 
-1. Move the `camera_keyb0ard_shortcuts` directory inside Blender's `\scripts\addons\` directory, e.g. `C:\Programs\blender\2.93\scripts\addons\`.
+1. Move the `camera_keyboard_shortcuts` directory inside Blender's `\scripts\addons\` directory, e.g. `C:\Programs\blender\2.93\scripts\addons\`.
 2. Open Blender, then go to `Edit -> Preferences`. The Blender Preferences window will appear.
 3. Click the `Add-ons` tab.
 4. Search for the words `camera keyboard` and check the checkbox for `System: Camera Keyboard Shortcuts`.
