@@ -1,6 +1,6 @@
 # Introduction
 
-**camera_keyboard_shortcuts** is a Blender add-on that provides various labor-saving keyboard shortcuts mostly related to working with a stereoscopic Blender camera. If you model your objects in stereoscopic 3D (like, with a 3D monitor or using anaglyph glasses on a regular monitor), this add-on will most likely be useful.
+**Camera Keyboard Shortcuts** is a Blender add-on that provides various labor-saving keyboard shortcuts mostly related to working with a stereoscopic Blender camera. If you model your objects in stereoscopic 3D (like, with a 3D monitor or using anaglyph glasses on a regular monitor), this add-on will most likely be useful.
 
 To toggle between 2D, anaglyph, and two line interlaced 3D modes, use this keyboard shortcut command:
 * `wm.camera_keyboard_shortcuts_toggle_3d_mode`
